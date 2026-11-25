@@ -1,11 +1,54 @@
-name: River Data Collection
+name: Irish River Data Collection
 
 on:
   workflow_dispatch:
 
+  schedule:
+    # Collect OPW water levels every 15 minutes
+    - cron: "*/15 * * * *"
+
+    # Collect Met Eireann rainfall every 2 hours
+    - cron: "0 */2 * * *"
+
 jobs:
-  test:
+  collect-opw:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '*/15 * * * *'
     runs-on: ubuntu-latest
+
     steps:
-      - name: Test workflow
-        run: echo "River monitoring workflow is working!"
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect OPW water levels
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: python src/opw_to_supabase.py
+
+  collect-met:
+    if: github.event_name == 'workflow_dispatch' || github.event.schedule == '0 */2 * * *'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Collect Met Eireann rainfall
+        env:
+          SUPABASE_DB_URL: ${{ secrets.SUPABASE_DB_URL }}
+        run: python src/met_to_supabase.py
