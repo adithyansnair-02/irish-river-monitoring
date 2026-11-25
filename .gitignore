@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+
+# Local database
+database/*.db
+
+# Generated data
+data/*.json
