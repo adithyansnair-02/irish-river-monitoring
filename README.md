@@ -2,11 +2,20 @@
 
 ## 1. Project Overview
 
-This project collects, processes and integrates river water-level data from the Office of Public Works (OPW) and rainfall data from Met Éireann.
+The **Irish River Water Level Monitoring and Rainfall Data Integration System** collects river water-level data from the Office of Public Works (OPW) and rainfall observations from Met Éireann.
 
-It focuses on three monitoring stations along the River Shannon. The collected data is validated, integrated and stored in SQLite and Supabase PostgreSQL databases.
+The collected data is processed, validated and integrated to create a structured dataset combining river water levels and rainfall measurements across selected monitoring locations along the River Shannon.
 
-The project also uses GitHub Actions to automate data collection and database updates.
+### Main Activities
+- Collect data from OPW and Met Éireann APIs.
+- Extract relevant monitoring station observations.
+- Transform and validate the collected data.
+- Integrate river water-level and rainfall observations.
+- Store processed data in SQLite and Supabase.
+- Automate data collection using GitHub Actions.
+
+### Project Outcome
+A final processed dataset containing river water-level and rainfall observations from selected River Shannon monitoring locations.
 
 ## 2. Project Objectives
 
@@ -35,6 +44,7 @@ Selected stations:
 | Banagher | 0000025017 |
 
 Water-level readings are extracted using sensor reference `0001`.
+These stations were selected to collect water-level observations from different locations along the same river. This allows water-level measurements to be examined across multiple points along the River Shannon.
 
 ### Met Éireann – Rainfall
 
@@ -49,6 +59,8 @@ Selected stations:
 | Mullingar | 1 |
 
 Hourly rainfall observations are collected for the latest 48 hours using the `precipitation_amount` parameter. Measurements are in millimetres (mm).
+
+These stations provide rainfall observations from different locations in the wider Midlands region. They were selected as regional rainfall data sources for integration with the river water-level observations.
 
 ## 4. Technologies Used
 
@@ -90,15 +102,28 @@ irish-river-monitoring/
 ```
 
 ## 6. Data Processing
+After collecting data from OPW and Met Éireann, the raw observations go through several processing steps to create a structured dataset.
 
-The project follows these main stages:
+### 6.1 Data Extraction
+The system retrieves river water-level observations from the OPW API and rainfall observations from the Met Éireann API. Relevant fields, such as station IDs, timestamps, water levels and rainfall measurements, are extracted.
 
-1. **Acquisition:** Collect water-level and rainfall observations through public APIs.
-2. **Extraction:** Select relevant stations and required data fields.
-3. **Validation:** Check missing values, duplicates and invalid readings.
-4. **Integration:** Match rainfall observations with river readings using timestamps.
-5. **Transformation:** Calculate rainfall totals over 1-hour, 3-hour and 6-hour periods.
-6. **Storage:** Save records in JSON, CSV, SQLite and Supabase.
+### 6.2 Station Filtering
+The collected observations are filtered to include only the three selected River Shannon monitoring stations and the three selected rainfall stations.
+
+### 6.3 Data Transformation
+The extracted data is organised into a consistent structure. Timestamps are converted into a standard format so that observations from both sources can be compared.
+
+### 6.4 Data Validation
+The data is checked for missing values, duplicate records and invalid observations to improve data quality before integration.
+
+### 6.5 Data Integration
+River water-level observations are combined with rainfall observations using timestamps. For each river observation, the system selects the latest available rainfall observation at or before that time from each selected rainfall station.
+
+### 6.6 Rainfall Feature Calculation
+The system calculates rainfall totals over the previous 1-hour, 3-hour and 6-hour periods. These measurements provide additional rainfall information alongside the river water-level observations.
+
+### 6.7 Final Dataset
+The processed information is organised into a structured CSV file containing river water-level measurements, rainfall observations and rainfall-related features.
 
 ## 7. Database Management
 
