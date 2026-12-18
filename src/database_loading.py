@@ -1,3 +1,5 @@
+#AI ASSISTANCE:ChatGPT helped implement JSON data loading,SQL insert statements and SQLite database operations.
+#MY CONTRIBUTION:I checked the number of water-level and rainfall,records successfully stored in the database.
 import sqlite3
 import json
 

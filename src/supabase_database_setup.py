@@ -1,3 +1,6 @@
+#AI ASSISTANCE:ChatGPT helped implement the Supabase connectionand SQL commands for creating the database tables.
+#MY CONTRIBUTION:I ran the database setup and checked that the water_levels and rainfall tables were created in Supabase.
+
 import os
 import psycopg2
 from pathlib import Path

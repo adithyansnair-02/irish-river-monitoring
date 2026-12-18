@@ -1,3 +1,9 @@
+#AI ASSISTANCE :ChatGPT helped implement the database migration,including updating table structures and adding duplicate protection.
+#MY CONTRIBUTION :I ran the database migration and checked that the updated database structure was saved successfully.
+
+
+print("Database updated successfully!")
+print("Duplicate protection added!")
 import sqlite3
 
 print("Updating database structure...")

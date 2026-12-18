@@ -1,3 +1,5 @@
+#AI: API acquisition, data extraction,JSON storage and validation code was developed
+#MY CONTRIBUTION:I selected three River Shannon stations using their OPW IDs,I added checks to identify missing data values.
 import requests
 from datetime import datetime, timezone
 

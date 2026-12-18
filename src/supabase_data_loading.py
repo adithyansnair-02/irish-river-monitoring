@@ -1,3 +1,5 @@
+#AI ASSISTANCE:ChatGPT helped implement the JSON data upload,PostgreSQL insert queries and Supabase connection.
+#MY CONTRIBUTION:I also tried inserting records and checked the number of water-level and rainfall records uploaded to Supabase.
 import json
 import os
 import psycopg2

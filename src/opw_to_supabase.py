@@ -1,3 +1,5 @@
+#AI ASSISTANCE:ChatGPT helped implement the automated OPW data collection, API extraction and Supabase upload process.
+#MY CONTRIBUTION:I selected Athlone, Shannonbridge and Banagher for the project's automated water-level collection.
 import os
 import requests
 import psycopg2

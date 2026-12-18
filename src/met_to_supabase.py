@@ -1,3 +1,4 @@
+# MY CONTRIBUTION:I selected Gurteen, Mount Dillon and Mullingar as the rainfall monitoring stations for the project.
 import os
 import requests
 import psycopg2

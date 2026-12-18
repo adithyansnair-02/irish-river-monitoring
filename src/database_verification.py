@@ -1,3 +1,5 @@
+#AI ASSISTANCE : ChatGPT helped implement the SQLite connection and SQL queries used to retrieve database records.
+#MY CONTRIBUTION : I displayed and reviewed sample water-level and rainfall records to check the stored database data.
 import sqlite3
 
 print("Irish River Monitoring System")

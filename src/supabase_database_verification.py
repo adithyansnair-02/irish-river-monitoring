@@ -1,3 +1,5 @@
+#MY CONTRIBUTION:I checked the number of water-level and rainfall records and reviewed sample records stored in Supabase.
+#AI ASSISTANCE:ChatGPT helped implement the Supabase connection and SQL queries for retrieving database records.
 import os
 import psycopg2
 from pathlib import Path

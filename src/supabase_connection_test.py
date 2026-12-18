@@ -1,3 +1,5 @@
+#AI ASSISTANCE:ChatGPT helped implement the Supabase connection using PostgreSQL and environment variables.
+#MY CONTRIBUTION:I tested the Supabase connection and checked whether the database connection was successful.
 import os
 import psycopg2
 from dotenv import load_dotenv

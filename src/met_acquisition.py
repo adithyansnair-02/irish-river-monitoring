@@ -1,3 +1,7 @@
+# AI : ChatGPT helped me implement the Met Éireann API connection,retrieve rainfall data and handle API pagination.
+# MY CONTRIBUTION : I selected Gurteen, Mount Dillon and Mullingar as the rainfall monitoring stations for the project, Missing value validation.
+
+
 import requests
 import json
 from datetime import datetime, timedelta, timezone
@@ -5,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 # Display the project name
 print("Irish River Monitoring System")
 print("Connecting to Met Éireann data source...")
-
+#
 
 # Store the names and IDs of our selected rainfall stations
 stations = {

@@ -1,3 +1,5 @@
+# AI ASSISTED : ChatGPT helped implement the SQLite connection,table creation and database schema.
+# MY CONTRIBUTION :I checked that the database setup completed successfully and confirmed that the connection was closed.
 import sqlite3
 
 print("Irish River Monitoring System")

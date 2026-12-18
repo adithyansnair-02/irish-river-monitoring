@@ -1,3 +1,5 @@
+#AI ASSISTED :ChatGPT helped in implement in the data integration process,including matching river and rainfall records, converting timestamps and calculating rainfall totals.
+#MY CONTRIBUTION: I checked the integrated records, reviewed the output and saved the processed data into a JSON file.
 import json
 from datetime import datetime, timedelta, timezone
 
