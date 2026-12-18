@@ -204,7 +204,7 @@ ChatGPT assisted with Python implementation, API integration, data processing, S
 The student contributed to project requirements, station selection, execution and testing of scripts, review of outputs and verification of stored data.
 
 AI-assisted contributions are identified in the relevant source files. A separate AI prompt-response record is maintained in accordance with module requirements.
-
+CHATGPT :https://chatgpt.com/share/6b25b108-c6b4-83eb-832e-6aa9cc9dddf6 (The original project conversation covered November 10 to December 18, 2026. However, the discussions between November 11 and December 17 became inaccessible in the original chat.I attempted recovery using ChatGPT's Version History and identified Version 6 as containing the required conversation. I then branched it into a new chat to preserve the recovered content.Although the branched conversation is accessible, ChatGPT repeatedly displays "Load the conversation before sharing", preventing the generation of a shareable link.)
 ## 13. Conclusion
 
 This project demonstrates a complete data engineering workflow for collecting, validating, integrating and storing Irish river water-level and rainfall observations.
